@@ -1,3 +1,5 @@
+# WAP TO TAKE USER'S NAME AND AGE AND DISPLAY:
+
 name = input("enter your name:")
 age = int(input("enter your age:"))
 
